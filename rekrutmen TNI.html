@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Penerimaan Calon Prajurit TNI</title>
+
+<!-- Font: Poppins (mendekati tipografi pada tampilan asli) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============ RESET ============ */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #ffffff;
+  color: #3d3d3d;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ============ LAYOUT UTAMA ============ */
+.page {
+  max-width: 1152px;   /* 1112px konten + padding kiri-kanan */
+  margin: 0 auto;
+  padding: 55px 20px 80px;
+}
+
+/* ============ HEADER ============ */
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-title {
+  font-size: 2.7rem;          /* ±43px */
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #3b3b3b;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.page-subtitle {
+  font-size: 1.25rem;         /* ±20px */
+  font-weight: 400;
+  color: #5b6b7c;
+}
+
+/* ============ GRID KARTU ============ */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ============ KARTU ============ */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 205px;
+  padding: 22px 20px 14px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 2px;
+  text-align: center;
+  transition: box-shadow .22s ease, transform .22s ease, border-color .22s ease;
+}
+
+.card:hover {
+  border-color: #d8d8d8;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+  transform: translateY(-2px);
+}
+
+/* --- Area lambang --- */
+.card-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  height: 92px;
+  margin-bottom: 14px;
+}
+
+.card-logo img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Kartu Taruna Akademi TNI memuat 3 lambang berdampingan */
+.card-logo.is-triple img {
+  height: 88px;
+}
+
+/* --- Teks kartu --- */
+.card-title {
+  font-size: 1.125rem;        /* ±18px */
+  font-weight: 700;
+  color: #33393f;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.card-status {
+  font-size: .9rem;           /* ±14.4px */
+  font-weight: 400;
+  color: #9aa5b1;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .page-title {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 40px 16px 56px;
+  }
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .page-title {
+    font-size: 1.6rem;
+  }
+  .page-subtitle {
+    font-size: .95rem;
+  }
+  .card-logo.is-triple {
+    gap: 12px;
+  }
+  .card-logo.is-triple img {
+    height: 68px;
+  }
+}
+</style>
+</head>
+
+<body>
+  <main class="page">
+
+    <!-- ===== HEADER ===== -->
+    <header class="page-header">
+      <h1 class="page-title">Jadwal Penerimaan Calon Prajurit TNI</h1>
+      <p class="page-subtitle">Klik salah satu tautan di bawah ini untuk mendaftar.</p>
+    </header>
+
+    <!-- ===== GRID KARTU ===== -->
+    <section class="card-grid">
+
+      <!-- Baris 1 -->
+      <a class="card" href="#">
+        <div class="card-logo is-triple">
+          <img src="assets/logo-tni-ad.png" alt="Lambang TNI AD">
+          <img src="assets/logo-tni-al.png" alt="Lambang TNI AL">
+          <img src="assets/logo-tni-au.png" alt="Lambang TNI AU">
+        </div>
+        <h2 class="card-title">Taruna Akademi TNI</h2>
+        <p class="card-status">3 Maret s.d 10 April 2026</p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-mabes-tni.png" alt="Lambang Mabes TNI">
+        </div>
+        <h2 class="card-title">Pa PSDP<br>Penerbang TNI</h2>
+        <p class="card-status">Sudah Ditutup</p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-mabes-tni.png" alt="Lambang Mabes TNI">
+        </div>
+        <h2 class="card-title">Pa PK TNI<br>Reguler Gelombang I</h2>
+        <p class="card-status">Sudah Ditutup</p>
+      </a>
+
+      <!-- Baris 2 -->
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-ad.png" alt="Lambang TNI AD">
+        </div>
+        <h2 class="card-title">Bintara AD</h2>
+        <p class="card-status"></p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-ad.png" alt="Lambang TNI AD">
+        </div>
+        <h2 class="card-title">Tamtama AD</h2>
+        <p class="card-status"></p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-al.png" alt="Lambang TNI AL">
+        </div>
+        <h2 class="card-title">Bintara AL Gel II</h2>
+        <p class="card-status">Dibuka s.d. 31 Maret 2026</p>
+      </a>
+
+      <!-- Baris 3 -->
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-al.png" alt="Lambang TNI AL">
+        </div>
+        <h2 class="card-title">Tamtama AL Gel II</h2>
+        <p class="card-status">Dibuka s.d. 31 Maret 2026</p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-au.png" alt="Lambang TNI AU">
+        </div>
+        <h2 class="card-title">Bintara PK Gel-I TNI AU</h2>
+        <p class="card-status"></p>
+      </a>
+
+      <a class="card" href="#">
+        <div class="card-logo">
+          <img src="assets/logo-tni-au.png" alt="Lambang TNI AU">
+        </div>
+        <h2 class="card-title">Tamtama PK Gel-I TNI AU</h2>
+        <p class="card-status"></p>
+      </a>
+
+    </section>
+  </main>
+</body>
+</html>
