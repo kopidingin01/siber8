@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#253426",
+          "primary-fixed-dim": "#e9c349",
+          "outline": "#99907c",
+          "surface-variant": "#323632",
+          "surface-container-low": "#181d19",
+          "secondary-fixed": "#d6e7d3",
+          "tertiary-fixed": "#dbe5d9",
+          "secondary": "#bacbb8",
+          "surface": "#101411",
+          "on-secondary-container": "#a8baa7",
+          "on-primary-fixed-variant": "#574500",
+          "on-error": "#690005",
+          "inverse-primary": "#735c00",
+          "error": "#ffb4ab",
+          "surface-tint": "#e9c349",
+          "on-tertiary-fixed-variant": "#404940",
+          "surface-container": "#1c211d",
+          "primary-container": "#d4af37",
+          "primary": "#f2ca50",
+          "on-primary": "#3c2f00",
+          "error-container": "#93000a",
+          "surface-container-highest": "#323632",
+          "background": "#101411",
+          "surface-dim": "#101411",
+          "on-tertiary-container": "#3e483e",
+          "outline-variant": "#4d4635",
+          "on-tertiary-fixed": "#151e16",
+          "on-primary-container": "#554300",
+          "surface-container-lowest": "#0b0f0c",
+          "tertiary-container": "#acb6aa",
+          "surface-bright": "#363a36",
+          "secondary-fixed-dim": "#bacbb8",
+          "on-secondary-fixed": "#101f12",
+          "tertiary-fixed-dim": "#bfc9bd",
+          "primary-fixed": "#ffe088",
+          "on-primary-fixed": "#241a00",
+          "inverse-surface": "#e0e3de",
+          "on-tertiary": "#29332a",
+          "on-surface": "#e0e3de",
+          "on-error-container": "#ffdad6",
+          "on-surface-variant": "#d0c5af",
+          "on-background": "#e0e3de",
+          "on-secondary-fixed-variant": "#3b4b3c",
+          "inverse-on-surface": "#2d312e",
+          "surface-container-high": "#272b27",
+          "secondary-container": "#3b4b3c",
+          "tertiary": "#c7d1c5"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-md": "1rem",
+          "space-xs": "0.5rem",
+          "space-2xl": "3rem",
+          "gutter-mobile": "1rem",
+          "space-2xs": "0.25rem",
+          "space-3xl": "4.5rem",
+          "space-lg": "1.5rem",
+          "gutter-desktop": "1.5rem",
+          "space-xl": "2rem",
+          "space-sm": "0.75rem",
+          "container-max": "1360px"
+        },
+        "fontFamily": {
+          "body-md": [
+            "Inter"
+          ],
+          "display-xl-mobile": [
+            "Oswald"
+          ],
+          "label-tactical": [
+            "Oswald"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Oswald"
+          ],
+          "display-xl": [
+            "Oswald"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Oswald"
+          ],
+          "headline-sm": [
+            "Oswald"
+          ],
+          "headline-lg": [
+            "Oswald"
+          ]
+        },
+        "fontSize": {
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "display-xl-mobile": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-tactical": [
+            "13px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.12em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-xl": [
+            "64px",
+            {
+              "lineHeight": "72px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-background font-body-md text-on-surface min-h-screen selection:bg-primary selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.6)]"><div class="w-full bg-surface-container-low"><div class="max-w-[1360px] mx-auto px-gutter-desktop h-8 flex items-center justify-between font-label-md text-label-md"><div class="flex items-center gap-space-sm"><div class="flex flex-col w-4 h-3 overflow-hidden shadow-sm"><div class="w-full h-1.5 bg-[#E70011]"></div><div class="w-full h-1.5 bg-[#FFFFFF]"></div></div><span class="tracking-wider text-secondary">SITUS RESMI TENTARA NASIONAL INDONESIA ANGKATAN DARAT • REPUBLIK INDONESIA</span></div><div class="hidden md:flex items-center gap-space-lg"><div class="flex items-center gap-space-2xs text-secondary hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined text-[14px]">language</span><span>IDN / ENG</span></div><div class="flex items-center gap-space-2xs text-secondary hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined text-[14px]">military_tech</span><span>PORTAL KOTAMA</span></div><div class="flex items-center gap-space-2xs text-secondary hover:text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined text-[14px]">shield</span><span>PUSDALOPS</span></div></div></div></div><div class="h-20 max-w-[1360px] mx-auto px-gutter-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Logo TNI AD Kartika Eka Paksi" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmBNWy5krxhwm9WCsjQNkQQZzvztCoKYuIhJY7dFv4Psj41zVDlNEKyUJsbC44-TxVBsgpVF2EtL4CLSSA8kSwvye4goqvbDynjLrwJPUsWGPIqCdzSOkAwkdH6TBkFjoPFefQdwm2Tdi4MXuVMgjdx8b0la97kd_zFNVTL_OvUcNe07wXqZlct7qwMeMYK_GQJx7lq6NETUSyCpUZ6h1TNqC4TQ-ZZZXKfXHKWIZVKYfwYiLCWEM2"/><div class="flex flex-col"><span class="font-headline-md text-headline-md text-on-surface tracking-wider leading-none uppercase">TNI ANGKATAN DARAT</span><span class="font-label-tactical text-label-tactical text-primary tracking-[0.25em] mt-1">KARTIKA EKA PAKSI</span></div></div><nav class="hidden xl:flex items-center gap-space-lg h-full" data-active-classes="text-primary border-b-2 border-primary"><a aria-current="page" class="font-label-tactical uppercase transition-colors py-2 text-primary border-b-2 border-primary" data-path="beranda" href="#">Beranda</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="profil" href="#">Profil</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="berita" href="#">Berita</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="multimedia" href="#">Multimedia</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="publikasi" href="#">Publikasi</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="rekrutmen-tni-ad" href="#">Rekrutmen &amp; CASN</a><a class="font-label-tactical text-label-tactical uppercase text-on-surface-variant hover:text-primary transition-colors py-2" data-path="ppid-dan-layanan" href="#">PPID &amp; Layanan</a></nav><div class="flex items-center gap-space-sm"><div class="relative hidden sm:block"><input class="bg-surface-container font-body-sm text-body-sm text-on-surface placeholder:text-outline pl-9 pr-3 py-1.5 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary w-48 lg:w-56" placeholder="Cari Doktrin, Rilis, Satuan..." type="text"/><span class="material-symbols-outlined absolute left-2.5 top-2 text-[18px] text-outline">search</span></div><a class="hidden sm:inline-flex items-center gap-space-xs px-space-md py-2 bg-primary text-on-primary font-label-tactical text-label-tactical uppercase tracking-wider rounded shadow hover:bg-primary-fixed-dim transition-all" data-path="rekrutmen-tni-ad" href="#"><span class="material-symbols-outlined text-[18px]">how_to_reg</span><span>REKRUTMEN TNI</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button aria-label="Buka Menu Navigasi" class="xl:hidden p-2 text-on-surface hover:text-primary focus:outline-none"><span class="material-symbols-outlined text-[24px]">menu</span></button></div></div></header><main class="w-full pt-28 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION: US ARMY / MILITARY IMPACT STYLE -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest">
+<!-- Cinematic Full-Bleed Tactical Background -->
+<div class="relative w-full min-h-[580px] lg:min-h-[680px] flex items-end">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Modern Indonesian Army TNI AD Main Battle Tank Leopard 2RI advancing across tactical terrain with disciplined elite infantry soldiers in digital camouflage gear, dramatic golden hour battlefield light, smoke and dusk horizon atmosphere with military helicopter silhouette overhead in deep olive and slate carbon tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHtDtv0WxzUAikUKWs96DgtM-DYhLqUQ1TzO7dasi4dVz4GRQei2iTwOhbCYbfUu3bwsyEFPvXG4Hm9kEnz6B_PHKTjonJ7e315lcAmhLOXP7ZcIdmj_HpirJNTgqG9WMK5vDameeQUlJ6jCUwPembC1PR9LWQEHV6CKZoump4jj6m8p06oiNp02Ssa_GwaQC5BrX115899L0QteOK0tnAneRHv3Bk0CQJFBz4gEh-MgfvGLTBu4B9')"></div>
+<!-- Tactical Atmospheric Overlays -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-lowest/80 to-surface-container-lowest/30"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/70 to-transparent"></div>
+<!-- Hero Content Frame -->
+<div class="relative z-10 w-full max-w-[1360px] mx-auto px-gutter-desktop pb-space-2xl pt-space-xl">
+<div class="max-w-3xl space-y-space-md">
+<!-- Official Identifier Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high/90 backdrop-blur-md rounded-lg shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-tactical text-label-tactical uppercase tracking-wider text-primary">KOMANDO STRATEGIS PERTAHANAN DARAT</span>
+<span class="text-outline text-body-sm">•</span>
+<span class="font-label-md text-label-md text-secondary uppercase">DOKTRIN KARTIKA EKA PAKSI</span>
+</div>
+<!-- Master Typographic Statement -->
+<div class="space-y-space-2xs">
+<h1 class="font-display-xl text-display-xl uppercase text-on-surface tracking-wider leading-[1.08] drop-shadow-md">
+              TANGGUH, PROFESIONAL, <span class="text-primary">DICINTAI RAKYAT</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary-fixed max-w-2xl leading-relaxed">
+              Mewujudkan kekuatan pertahanan matra darat yang adaptif, modern, dan berintegritas tinggi dalam mengawal kedaulatan Negara Kesatuan Republik Indonesia dari Sabang hingga Merauke.
+            </p>
+</div>
+<!-- Tactical Action Group -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-xl py-3.5 bg-primary text-on-primary font-label-tactical text-label-tactical uppercase tracking-widest rounded-lg shadow-lg hover:bg-primary-fixed-dim transition-all group" href="#rekrutmen-section">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-110">military_tech</span>
+<span>BERGABUNG BERSAMA KAMI (REKRUTMEN)</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-3.5 bg-surface-container-high/80 backdrop-blur text-on-surface font-label-tactical text-label-tactical uppercase tracking-wider rounded-lg shadow-sm hover:bg-surface-bright transition-all" href="#kotama-satuan">
+<span class="material-symbols-outlined text-[18px] text-primary">account_tree</span>
+<span>TELUSURI KOTAMA &amp; SATUAN</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- TACTICAL TELEMETRY STRIP (ARMY.MIL COMMAND STATS STYLE) -->
+<div class="w-full bg-surface-container-low shadow-inner">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop py-space-sm grid grid-cols-2 md:grid-cols-4 gap-space-md items-center font-label-tactical text-label-tactical">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-primary text-[20px]">radar</span>
+<div class="flex flex-col">
+<span class="text-outline text-label-md leading-none">STATUS OPERASIONAL</span>
+<span class="text-on-surface font-headline-sm text-headline-sm uppercase leading-tight">SIAGA KOMANDO TK-1</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-primary text-[20px]">water_drop</span>
+<div class="flex flex-col">
+<span class="text-outline text-label-md leading-none">MANUNGGAL AIR</span>
+<span class="text-on-surface font-headline-sm text-headline-sm uppercase leading-tight">3.000 TITIK TUNTAS</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-primary text-[20px]">handshake</span>
+<div class="flex flex-col">
+<span class="text-outline text-label-md leading-none">KERJASAMA GLOBAL</span>
+<span class="text-on-surface font-headline-sm text-headline-sm uppercase leading-tight">LATMA GARUDA SHIELD</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-primary text-[20px]">shield</span>
+<div class="flex flex-col">
+<span class="text-outline text-label-md leading-none">JEMBATAN PERINTIS</span>
+<span class="text-on-surface font-headline-sm text-headline-sm uppercase leading-tight">2.500 JEMBATAN GARUDA</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SOEDIRMAN QUOTE BANNER: SOLEMN HISTORICAL AUTHORITY -->
+<section class="w-full bg-surface-container py-space-xl">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop">
+<div class="relative bg-surface-container-high rounded-xl p-space-xl md:p-space-2xl overflow-hidden shadow-lg">
+<div class="absolute -right-8 -bottom-8 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[240px] text-primary">military_tech</span>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row gap-space-lg items-start md:items-center justify-between">
+<div class="space-y-space-xs max-w-4xl">
+<div class="flex items-center gap-space-xs text-primary font-label-tactical text-label-tactical uppercase tracking-widest">
+<span class="material-symbols-outlined text-[18px]">format_quote</span>
+<span>PESAN ABADI PANGLIMA BESAR JENDERAL SOEDIRMAN</span>
+</div>
+<blockquote class="font-headline-md text-headline-md text-on-surface italic leading-snug">
+              “Satu-satunya hak milik nasional Republik Indonesia yang masih tetap utuh tidak berubah-ubah meskipun harus menghadapi segala macam soal dan perubahan adalah hanya Tentara Nasional Indonesia.”
+            </blockquote>
+<p class="font-label-md text-label-md text-secondary tracking-wider uppercase">
+              YOGYAKARTA, 1 AGUSTUS 1949 • DOKTRIN PERTAHANAN SEMESTA INDONESIA
+            </p>
+</div>
+<div class="shrink-0">
+<a class="inline-flex items-center gap-space-xs px-space-md py-2.5 bg-surface-container-low text-primary hover:text-on-primary hover:bg-primary font-label-tactical text-label-tactical uppercase tracking-wider rounded-lg transition-all shadow-sm" href="#profil-sejarah">
+<span>SEJARAH PERJUANGAN</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- RILIS PIMPINAN & BERITA UTAMA (TOP STORIES GRID) -->
+<section class="w-full bg-surface py-space-2xl">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop space-y-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-space-xs text-primary font-label-tactical text-label-tactical uppercase tracking-widest">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+<span>PUBLIKASI RESMI DISPENAD</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide mt-1">
+            WARTA &amp; RILIS PIMPINAN TNI AD
+          </h2>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary hover:text-primary-fixed-dim font-label-tactical text-label-tactical uppercase tracking-wider transition-colors" href="#semua-berita">
+<span>LIHAT SELURUH BERITA</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Bento News Mosaic Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Lead Hero Story (7 cols) -->
+<article class="lg:col-span-7 group bg-surface-container rounded-xl overflow-hidden shadow-md flex flex-col justify-between">
+<div class="relative w-full h-80 overflow-hidden bg-surface-container-high">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Kasad Jenderal TNI Maruli Simanjuntak in olive military uniform inspecting civil engineering community project and renewable waste-to-energy territorial initiative alongside village engineers and soldiers in West Java Kodam III Siliwangi" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfMAN-R9LfiqwBG0AgnlYvJyyCX8kbwH-U168eCtyL0stCa3Ou5n359f9ZFRJDIl-g9IHfKC_8pTLDNhnNzQYgLmRTNYgE9s7cNEj4C7Payr_vUEzQ6e4eLLiDQkwFMjH94gjpKcOLLYzNCuRNb57Ro_mBXgky9roXVsfxxjPUYKvJBlEu9m7cV0fC8IH0CZSIP7-oQ5_En-QFgdjz3sCFlh28R04NBR1W6NaH9af43mJ-MMyIZPG7')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-space-md left-space-md px-space-sm py-1 bg-primary text-on-primary font-label-tactical text-label-tactical uppercase tracking-wider rounded-lg shadow-sm">
+              RILIS PIMPINAN KASAD
+            </span>
+</div>
+<div class="p-space-lg md:p-space-xl space-y-space-sm flex-1 flex flex-col justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm text-outline font-label-md text-label-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span>04 SEPTEMBER 2026</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">location_on</span>GARUT, KODAM III/SILIWANGI</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase group-hover:text-primary transition-colors leading-snug">
+                Dari Energi hingga Sampah, Kasad Dorong Solusi Nyata TNI AD untuk Masyarakat
+              </h3>
+<p class="font-body-md text-body-md text-secondary leading-relaxed">
+                Dalam kunjungan kerja operasional di wilayah Kodam III/Siliwangi, Kepala Staf Angkatan Darat Jenderal TNI Maruli Simanjuntak menegaskan bahwa program TNI AD harus langsung menyentuh kesulitan rakyat, mulai dari pengolahan limbah organik menjadi energi mandiri hingga penyediaan akses air bersih di pelosok.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="text-primary font-label-tactical text-label-tactical uppercase tracking-wider flex items-center gap-1">
+                BACA SELENGKAPNYA <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+</span>
+<span class="font-label-md text-label-md text-outline">DOKUMEN NO: DISPENAD-RLS-0926</span>
+</div>
+</div>
+</article>
+<!-- Secondary Story Stack (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Sub-Card 1 -->
+<article class="bg-surface-container rounded-xl p-space-md flex gap-space-md group hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="w-32 h-28 shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform group-hover:scale-105" data-alt="Joint military exercise Garuda Shield between TNI AD Indonesian soldiers and US Army soldiers in tactical formation conducting live fire coordination in the jungle" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCF2x8s0Mrwy9BfLjSAGKj8KThH2Y5RT6W1e0RYheHXUY_f540bkCy82yvdOj5c8t1SnWdGTEIatXQtBUUhIEUSn3niUDYHuG_CwFxerns7hMaV5jq8ofkcaEbfNVtu379XkIXl9ttmkRocbpzXhYKIk16ZiqRQx6xRDYRmZt9kFV4CV1QcLucnhL4cL6Vrbus1bXC1tm5yauRBP72jXa_fS6sKnYWrl9-OHrEie5cfMln6P5Hd1L84')"></div>
+</div>
+<div class="flex flex-col justify-between min-w-0">
+<div class="space-y-1">
+<span class="text-primary font-label-tactical text-label-tactical uppercase tracking-wider">OPERASI &amp; LATMA</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors leading-snug truncate-2">
+                  TNI AD dan US Army Tuntaskan 15 Hari Latihan, Interoperabilitas Makin Teruji
+                </h4>
+</div>
+<span class="text-outline font-label-md text-label-md">PUSLATPUR BASTUR • 03 SEP 2026</span>
+</div>
+</article>
+<!-- Sub-Card 2 -->
+<article class="bg-surface-container rounded-xl p-space-md flex gap-space-md group hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="w-32 h-28 shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform group-hover:scale-105" data-alt="Indonesian combat engineer corps Zeni TNI AD inaugurating a new modern suspension bridge over a wide river in Surabaya Genting Kalianak with cheerful community residents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhj3aImf4hFkrH7NW0_Ar77Gm12Rml5D9f157RlrVvyRWIsxccRC8r03nCZpVHmN0bUU_r9ppnlg6QENzygwM0MB16xrraDRZyd9qFsicIBX9Y-CcolwfoTrMqi5MFgas_p-gT_Qk5W7fFQjobXm50WLQt90RQhyYZ8S_QMtIjs2XPvPesiL3rsb5plnMAndwHImOzxpVSolW6cTbxtpCPFs_wFdzDq8-Pqw8WawwISp4SP90ud_wM')"></div>
+</div>
+<div class="flex flex-col justify-between min-w-0">
+<div class="space-y-1">
+<span class="text-secondary-fixed font-label-tactical text-label-tactical uppercase tracking-wider">TERITORIAL &amp; INFRASTRUKTUR</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors leading-snug truncate-2">
+                  Tak Lagi Memutar 5 Kilometer, Jembatan Garuda Buka Jalan Baru Bagi Warga Surabaya
+                </h4>
+</div>
+<span class="text-outline font-label-md text-label-md">KODAM V/BRAWIJAYA • 03 SEP 2026</span>
+</div>
+</article>
+<!-- Sub-Card 3 -->
+<article class="bg-surface-container rounded-xl p-space-md flex gap-space-md group hover:bg-surface-container-high transition-colors shadow-sm">
+<div class="w-32 h-28 shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform group-hover:scale-105" data-alt="TNI AD cyber defense command officers working on monitors and tactical cybersecurity equipment in military tech operations center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDjodvvJz429wdJ4wtY_ff_Ss1-Sy9_GFhcBLCpVbtyASnSkthArIe1IjYHE0279movrCV9sweLK005rV9EjJRsXczwBzF6BzJiPrWgXeDB_YoyXu026TvJTbnGVdeveXOcuPQT1RGdFo0Ik7aVSSBfsbDljs_Mc0DaMoUsFdS10xG8KRUDWRBpaOBRi48U4wBX8AkG3kCQ1SRu3nob9ubdp9M4V9a3HqS5prGRpD6XFw-1Jsfe6mB')"></div>
+</div>
+<div class="flex flex-col justify-between min-w-0">
+<div class="space-y-1">
+<span class="text-primary font-label-tactical text-label-tactical uppercase tracking-wider">PRESTASI &amp; SIBER</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors leading-snug truncate-2">
+                  TNI AD Raih Tiga Gelar Juara Cyber Competition Rise The Ranger-2 Tahun 2026
+                </h4>
+</div>
+<span class="text-outline font-label-md text-label-md">SATSIBER TNI AD • 26 AGU 2026</span>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- PANDUAN, INFORMASI & SUMBER DAYA (ARMY.MIL GUIDES & RESOURCES INSPIRED) -->
+<section class="w-full bg-surface-container-lowest py-space-3xl" id="panduan-sumberdaya">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop space-y-space-xl">
+<!-- Section Title Badge -->
+<div class="flex flex-col space-y-1">
+<span class="text-primary font-label-tactical text-label-tactical uppercase tracking-[0.2em]">SISTEM TERPADU ANGKATAN DARAT</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wider">
+          PANDUAN, INFORMASI &amp; SUMBER DAYA
+        </h2>
+<p class="font-body-md text-body-md text-secondary max-w-3xl">
+          Akses resmi seluruh kanal pelayanan masyarakat, informasi karier kemiliteran, doktrin pendidikan, dan program kemitraan pertahanan rakyat semesta.
+        </p>
+</div>
+<!-- 6 Tactical Resource Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Card 1: Rekrutmen Prajurit -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#rekrutmen-section">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Young indonesian military cadets in crisp dress uniforms marching in discipline during graduation academy ceremony at Akmil Magelang" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8az3XBzjWsrQVqJq7MgL-d_oBjyc1-_zbnhJsFQwfd_r4K-PsPrB-7eDFakPe06K1a4O6XdSp3r7QUmAMhLlpv0DBxHUI5tI9i03KDotQJaG6feqbEy4Z-6p1rbn_fgaYTEYOBgu8WqYXLWGHlETsnz5eju-wOXnl7Az2jdzRotnjj-mNw8hClmlqryC5yd3zBl-tN-Ev1NpLwpDUjR_h3Sm3qMAMC3KjjxmFDJi4MYedc5MKlVSy')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-primary font-label-tactical text-label-tactical uppercase">
+              TARUNA • BINTARA • TAMTAMA
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                Pusat Rekrutmen Prajurit TNI AD
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Informasi jadwal penerimaan Akmil, Pa PK TNI, Bintara PK, dan Tamtama PK reguler serta keahlian khusus se-Indonesia.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>PENDAFTARAN RESMI</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</div>
+</div>
+</a>
+<!-- Card 2: TNI AD Manunggal Air -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#manunggal-air">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="TNI AD soldiers helping rural village children access fresh water tap from military borehole water filtration pump system in dry countryside" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuAJ3cWzIbEdOhDo3kRuvNtBMecfb3BWAnQ6eD697WyAANZVRnrwzOWhGkyiTh1i-EAnPk6DQEkbaOraTyXGh6Avv0KvYWFN0q25sI4lFiBb8u_u_uAequW1EMd5yGhzT4-AqFQuLl_ZQ2e8P-Ncxdpp5Fb41q1obgtbUuPrSbfrj8GRteb1pfBUjbfDWsQQqt1qq3p4ZV5vedSwXyTfz-_i6mCRzarWVrqAj5D8CNXOpQ-G_hCBDs')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-secondary-fixed font-label-tactical text-label-tactical uppercase">
+              KETAHANAN PANGAN &amp; AIR
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                TNI AD Manunggal Air &amp; Pangan
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Inisiatif strategis Kasad mengatasi kelangkaan air minum di 3.000 titik kekeringan dan cetak sawah ketahanan nasional.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>LIHAT SEBARAN TITIK</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Card 3: Lembaga Pendidikan & Doktrin -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#lembaga-pendidikan">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Indonesian Army officer military academy library and modern tactical strategy classroom with commander lecturing junior officers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDgj8OHcqZT502yqVAuLXGadMsW_zXoJ6KFh1tgfiN7fxZdMPMs7TI9a4MdcAwNduLv85j3Yl39Q7utwLmpA7qvEGflRwyYiDRtaqFzO-2XRzESb5rIZUQ1Ifh1Gf7yPUAWtPcxy_C-nmRSA8Oe95oxckLxYv-d2DnVDQueQaXzD7bDaqf8GYqTEYWC1RhoeJP4qkxkXlNK8Q5dhF5BR40kOUz_7z1vngKnUPrgwx5KosJGucrRpPEq')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-primary font-label-tactical text-label-tactical uppercase">
+              KODIKLAT • SESKOAD • AKMIL
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                Pendidikan, Doktrin &amp; Litbang
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Pengembangan perwira dan prajurit berwawasan global di Lemdiklat TNI AD, Sekolah Tinggi Hukum Militer, dan Seskoad.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>PORTAL LEMDIK</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Card 4: Kesejahteraan Prajurit & Babinsa Awards -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#babinsa-awards">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Babinsa territorial soldier smiling warmly standing beside rural farmers in lush green rice field holding agricultural equipment in Indonesia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXdzh3b9P3OKbvw2ytGFcUcZT08gaFoApbBkUqKrr2yYDXaoU203c4K67bc3WIfzAIcRvGKpPSmHm8zHYzU0qmiPLst5pYhxmbZwo1nDvePSmAyFZrJIhWPT46zuRp2fRPTHpZVyztcQ8bYqmnegGVWRzicMFYqvHWb93z_o4Re1fZhMCQYoEIMbHjRSin7KAMuS7JxcMeIvSBFIBfEPVunDsak6O2HaJ-ToUi1O7D36fdal1OykfE')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-secondary-fixed font-label-tactical text-label-tactical uppercase">
+              TERITORIAL RAKYAT
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                Babinsa Berdampak &amp; Penghargaan
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Apresiasi bagi Bintara Pembina Desa dan posyandu percontohan yang mempelopori perubahan sosial di garda terdepan nusantara.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>DOKUMENTASI PROGRAM</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Card 5: Jurnal Yudhagama & Palagan -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#jurnal-militer">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Close up view of authoritative military scientific publications titled Yudhagama and Palagan with gold military insignia on hardcover books" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARzzP66K27fckpu-Cm0rvM_kQsFHrlIk3jXBvV7yEzm50SwwAodUHFO2EmVcPw0S3v49HMUVvaCvYARacL90jTUgBc9yIifQgvK71-IhxHmGklH-vYUFFqCcoKW8cizxV3SUlfzFhKQjO2pmcv_2cSG3n5zHvlnD2972nbFtuehbY1AW5RsLI4sw2wLq6FOYY-te5mUKICYHXXC85ote-UcIfg9S1H6nzPMHoR-uGmRYcY_YhtSdoF')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-primary font-label-tactical text-label-tactical uppercase">
+              PUBLIKASI ILMIAH STRATEGIS
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                Jurnal Yudhagama &amp; Palagan
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Riset pemikiran strategis pertahanan negara, kajian taktik militer modern, analisis geopolitik kawasan, dan doktrin teritorial.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>UNDUH JURNAL DIGITAL</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Card 6: Layanan Informasi Publik (PPID) -->
+<a class="group bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col" href="#ppid-layanan">
+<div class="h-44 w-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Digital high-tech military public relations information service center with uniformed Indonesian army officers assisting civil guests" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPj2ecf06iVg3EnKc5Jpht2Xutk_BKo5uDpcoDCx40q17v6y9OSwtW3i1ThYcV_7Rk3S5J2Zh-wtP-4kcUAJeDwYdn36xQH_90rjR2bnHfOeZscp4dhn341HEZHb8utOitNRJvxJQhHJ-ZUFSFkMZy_stLnPRaO9P5eSY1wYm9mwyEd16xNsHi01yKUCcFYWtJzkhak37lw_i0nqKU15lqLHW6KiutkKO9LEcWYAeRajtseCLkU3hr')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute bottom-3 left-3 bg-surface-container-high/90 backdrop-blur px-2.5 py-1 rounded text-secondary-fixed font-label-tactical text-label-tactical uppercase">
+              TRANSPARANSI NEGARA
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">
+                PPID &amp; Layanan Masyarakat
+              </h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+                Layanan keterbukaan permohonan data publik, verifikasi informasi resmi militer, dan saluran pengaduan dinas terintegrasi.
+              </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 text-primary font-label-tactical text-label-tactical uppercase">
+<span>PERMOHONAN DATA</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- KARTIKA MEDIA & DOKUMENTASI OPERASIONAL (VIDEO SHOWCASE) -->
+<section class="w-full bg-surface-container-low py-space-2xl">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop space-y-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-space-xs text-primary font-label-tactical text-label-tactical uppercase tracking-widest">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>KARTIKA CHANNEL &amp; DOKUMENTER</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface tracking-wide mt-1">
+            AKSI OPERASI &amp; HUMANIS KESATRIA BANGSA
+          </h2>
+</div>
+<div class="flex items-center gap-space-xs font-label-tactical text-label-tactical">
+<span class="px-space-sm py-1 bg-surface-container rounded text-primary uppercase">PODCAST</span>
+<span class="px-space-sm py-1 bg-surface-container rounded text-secondary uppercase">60" BULETIN</span>
+<span class="px-space-sm py-1 bg-surface-container rounded text-secondary uppercase">TERITORIAL</span>
+</div>
+</div>
+<!-- Video Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Video Card 1 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden shadow-md">
+<div class="relative w-full h-52 bg-surface-container-high overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="TNI AD disaster rapid response unit Satgas Penanggulangan Bencana assisting recovery of elementary school SDN 152983 Hutanabolon after landslide" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBl97dUeHcIyb0y6jBpMy1jGbKvcQTXwdZhja6SFxTITfnFRdrw1LsbgU0nh3J4NuXwqcm6KtwkmRFIhfbWq-vfOeIaFwWc07ywiZTHzhRb0wT0Nbvjw18WHOfCP5AJ7IbF-X2YMq1wBJOoDdmrjzhBi7mHIbBhqJEOJ9CBv7cJLynVUznpCbXn8_NSTT4YXdpj3RJRK8MbansaviDS2R-VmkR6hwKyyA2f5dnLHTkLqjv0dJW41d7i')"></div>
+<div class="absolute inset-0 bg-surface-container-lowest/40 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[24px]">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 bg-surface-container-lowest/90 font-label-md text-label-md text-on-surface rounded">
+              08:42
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase">TANGGAP DARURAT BENCANA</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface leading-snug group-hover:text-primary transition-colors">
+              Aksi Cepat Satgas TNI AD Bersihkan Fasilitas Pendidikan di Solok &amp; Tapanuli
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">
+              Pemulihan darurat sekolah dasar terdampak tanah longsor guna mempercepat kembalinya aktivitas belajar mengajar putra-putri daerah.
+            </p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden shadow-md">
+<div class="relative w-full h-52 bg-surface-container-high overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Indonesian Army tactical engineer explaining high-altitude military drone technology innovation in modern military studio podcast set" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBn8ByVdEq28Tu57uQ2-5u9JUeRh5r12sjCVAsaczNAQbJrPGZVtNqeVRuaSWJaOvqpFz-kZtW54HGWIixVutUmDJENn5csDKucn7Y9eZ6EJpuu8kHQFt9XK4vfqVYJ5eF8VwkrIB6UlLaCIuycrnZzwAehtO_2l4cIIRTRcsDR9HHtRISw-NMOgWGfB59Hd2Cg8Rmek1_ktHh1AkqWV4L926fnmxDWL-WjSx-17edacTKTOKnbq77v')"></div>
+<div class="absolute inset-0 bg-surface-container-lowest/40 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[24px]">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 bg-surface-container-lowest/90 font-label-md text-label-md text-on-surface rounded">
+              24:15
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase">KARTIKA PODCAST • EP 42</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface leading-snug group-hover:text-primary transition-colors">
+              Desain Drone Inovatif Penopang Misi Operasi Tempur Modern TNI AD
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">
+              Diskusi mendalam bersama perwira litbang tentang adopsi drone tempur taktis dan sistem pengintaian tanpa awak buatan dalam negeri.
+            </p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden shadow-md">
+<div class="relative w-full h-52 bg-surface-container-high overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="Ceremonial reception of 568 young second lieutenants Perwira Remaja TNI AD standing at attention before the Chief of Staff of the Army" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCmXQyU865q38V4YgTYwzzHsuVAnb4iO3Fjqtmhie2PgSIcuQkL5h8ETt4WN70G_hgeV2sB_ZTg_TmHIoTs_iV1b-ABjKOKTMUp5nulOkv4A0Q3T6Kwx--ggJJOaMKybGWJ7IOekT5mH4I3HKzZfhMp2wCPu3NS381UdzaUuxByhTTPoVPAbcPGWHmwoExaKoi792WukqYTDuMgMbLTecTtLmQuOnkj02KQlOEPso3Ry8TBA6kLKXe')"></div>
+<div class="absolute inset-0 bg-surface-container-lowest/40 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[24px]">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 bg-surface-container-lowest/90 font-label-md text-label-md text-on-surface rounded">
+              01:00
+            </span>
+</div>
+<div class="p-space-md space-y-space-xs">
+<span class="text-primary font-label-tactical text-label-tactical uppercase">KESATRIA BANGSA 60"</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface leading-snug group-hover:text-primary transition-colors">
+              Penerimaan 568 Perwira Remaja Baru TNI AD: Harapan Penjaga Kedaulatan
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">
+              Sorotan singkat pengukuhan para perwira muda lulusan Akmil yang siap memimpin batalyon tempur di seluruh penjuru tanah air.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA SECTION: REKRUTMEN KESATRIA BANGSA (ARMY.MIL 'TAKE THE FIRST STEP' STYLE) -->
+<section class="relative w-full bg-surface-container-lowest overflow-hidden" id="rekrutmen-section">
+<div class="relative w-full min-h-[460px] flex items-center">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Dynamic shot of Indonesian Army soldiers in tactical combat gear emerging from armored vehicle in defensive training operation with gold dusk light" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeEozgMfLBErWvmOTcRD7wKKL0qBhVnhsub0dPUk6TsOQuWMORP2uafc1a9_VSaqW8QKsIBV4-NMAfn1aOZ2nb7vP0oPMI5wIRJPKxLEQKBaZqXdEuxoDLC1RZ2wavjgR0wrGKQIVFl7anQTqkoO2CDCeRZnuSHqkmH83nYsMNFjqTiyfoB7TOoXPLIsVP1r7_Q3R5I6LywZSn8IsfVjvKDpgpztOhaOB1F1a0yVJfLGq_RnhSqstA')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/85 to-surface-container-lowest/40"></div>
+<div class="relative z-10 w-full max-w-[1360px] mx-auto px-gutter-desktop py-space-2xl">
+<div class="max-w-2xl space-y-space-md">
+<div class="inline-flex items-center gap-space-xs px-3 py-1 bg-primary text-on-primary rounded font-label-tactical text-label-tactical uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">how_to_reg</span>
+<span>PENERIMAAN PRAJURIT TNI ANGKATAN DARAT TA 2026</span>
+</div>
+<h2 class="font-display-xl text-display-xl uppercase text-on-surface tracking-wider leading-none drop-shadow">
+            PANGGILAN IBU PERTIWI: <br/>
+<span class="text-primary">JADILAH KESATRIA</span> PENJAGA NUSANTARA
+          </h2>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+            Pengabdian tertinggi kepada bangsa dan negara menanti Anda. Raih kesempatan berkarier dalam barisan prajurit profesional Angkatan Darat melalui seleksi transparan, adil, dan tanpa pungutan biaya.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-space-xs px-space-xl py-4 bg-primary text-on-primary font-label-tactical text-label-tactical uppercase tracking-widest rounded-lg shadow-xl hover:bg-primary-fixed-dim transition-all" href="http://ad.rekrutmen-tni.mil.id" rel="noopener noreferrer" target="_blank">
+<span>DAFTAR SEKARANG (AD.REKRUTMEN-TNI.MIL.ID)</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-4 bg-surface-container-high/90 text-on-surface font-label-tactical text-label-tactical uppercase tracking-wider rounded-lg hover:bg-surface-bright transition-all" href="#tata-cara-daftar">
+<span class="material-symbols-outlined text-[18px] text-primary">download</span>
+<span>PANDUAN &amp; SYARAT PENDAFTARAN</span>
+</a>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs text-secondary font-label-md text-label-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>Pendaftaran Resmi Bebas Biaya</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[16px]">verified</span>Puspenad &amp; Ditajenad Terpadu</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MITRA & INSTITUSI PERTAHANAN KEMENTERIAN -->
+<section class="w-full bg-surface-container py-space-xl">
+<div class="max-w-[1360px] mx-auto px-gutter-desktop space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-tactical text-label-tactical uppercase tracking-widest text-outline">
+          JARINGAN INSTITUSI PERTAHANAN &amp; KOTAMA UTAMA
+        </span>
+<span class="font-label-md text-label-md text-secondary hidden sm:inline">
+          KEDAULATAN DAN KEAMANAN TERPADU
+        </span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-space-md text-center">
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">MABES TNI</span>
+<span class="font-label-md text-label-md text-secondary">Markas Besar</span>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">KEMHAN RI</span>
+<span class="font-label-md text-label-md text-secondary">Kemen Pertahanan</span>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">KOSTRAD</span>
+<span class="font-label-md text-label-md text-secondary">Cadangan Strategis</span>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">KOPASSUS</span>
+<span class="font-label-md text-label-md text-secondary">Pasukan Khusus</span>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">TNI AL</span>
+<span class="font-label-md text-label-md text-secondary">Matra Laut</span>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg hover:bg-surface-container-high transition-colors flex flex-col items-center justify-center gap-1 shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary uppercase">TNI AU</span>
+<span class="font-label-md text-label-md text-secondary">Matra Udara</span>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest mt-space-3xl"><div class="max-w-[1360px] mx-auto px-gutter-desktop py-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-2xl mb-space-2xl"><div class="space-y-space-md"><div class="flex items-center gap-space-sm"><img alt="Logo TNI AD" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmBNWy5krxhwm9WCsjQNkQQZzvztCoKYuIhJY7dFv4Psj41zVDlNEKyUJsbC44-TxVBsgpVF2EtL4CLSSA8kSwvye4goqvbDynjLrwJPUsWGPIqCdzSOkAwkdH6TBkFjoPFefQdwm2Tdi4MXuVMgjdx8b0la97kd_zFNVTL_OvUcNe07wXqZlct7qwMeMYK_GQJx7lq6NETUSyCpUZ6h1TNqC4TQ-ZZZXKfXHKWIZVKYfwYiLCWEM2"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-wide uppercase">TNI ANGKATAN DARAT</span><span class="font-label-tactical text-label-tactical text-primary">KARTIKA EKA PAKSI</span></div></div><p class="font-body-sm text-body-sm text-secondary leading-relaxed">Dinas Penerangan TNI Angkatan Darat (Dispenad)<br/>Markas Besar Angkatan Darat<br/>Jl. Veteran No. 5, Gambir, Jakarta Pusat 10110<br/>DKI Jakarta, Republik Indonesia</p><div class="flex items-center gap-space-xs pt-space-xs"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-md text-label-md text-secondary">STATUS: SIAGA KOMANDAN OPERASIONAL</span></div></div><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase">KOTAMA &amp; SATUAN</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-secondary"><li class="hover:text-on-surface transition-colors"><a href="#">Kostrad (Komando Cadangan Strategis)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Kopassus (Komando Pasukan Khusus)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Kodiklatad (Pendidikan dan Doktrin)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Pusterad (Teritorial Angkatan Darat)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Pusomad (Polisi Militer Angkatan Darat)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Daftar Seluruh Kodam I - XVIII</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase">INSTITUSI PERTAHANAN</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-secondary"><li class="hover:text-on-surface transition-colors"><a href="#">Markas Besar TNI (Mabes TNI)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">TNI Angkatan Laut (TNI AL)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">TNI Angkatan Udara (TNI AU)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Kementerian Pertahanan RI (Kemhan)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Kemenko Polkam RI</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Lemhannas Republik Indonesia</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase">LAYANAN &amp; INFORMASI</h3><ul class="space-y-space-xs font-body-sm text-body-sm text-secondary"><li class="hover:text-on-surface transition-colors"><a data-path="rekrutmen-tni-ad" href="#">Pusat Rekrutmen Taruna &amp; Tamtama</a></li><li class="hover:text-on-surface transition-colors"><a data-path="ppid-dan-layanan" href="#">Layanan Permohonan PPID TNI AD</a></li><li class="hover:text-on-surface transition-colors"><a data-path="publikasi" href="#">Jurnal Ilmiah Yudhagama &amp; Palagan</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Pengaduan Masyarakat (Whistleblowing)</a></li><li class="hover:text-on-surface transition-colors"><a href="#">Katalog Alutsista &amp; Sejarah Perjuangan</a></li></ul></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="font-label-md text-label-md text-secondary text-center md:text-left">© 2025 DINAS PENERANGAN TNI ANGKATAN DARAT (DISPENAD). HAK CIPTA DILINDUNGI UNDANG-UNDANG REPUBLIK INDONESIA.</div><div class="flex items-center gap-space-md font-label-md text-label-md text-outline"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">security</span>STANDAR ENKRIPSI PERTAHANAN NEGARA</span><span>•</span><span>KEBIJAKAN PRIVASI MILITER</span></div></div></div></footer></body></html>
