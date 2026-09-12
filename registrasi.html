@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Registrasi</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  .container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 400px;
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #444;
+  }
+  input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  input:focus {
+    outline: none;
+    border-color: #4a90e2;
+  }
+  button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #357abd;
+  }
+  .error {
+    color: red;
+    font-size: 12px;
+    margin-top: 3px;
+    display: none;
+  }
+  .success-msg {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Form Registrasi</h2>
+  <form id="registerForm" novalidate>
+    <label for="nama">Nama Lengkap</label>
+    <input type="text" id="nama" placeholder="Masukkan nama lengkap">
+    <div class="error" id="errorNama">Nama wajib diisi</div>
+
+    <label for="email">Email</label>
+    <input type="text" id="email" placeholder="Masukkan email">
+    <div class="error" id="errorEmail">Email tidak valid</div>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="Minimal 6 karakter">
+    <div class="error" id="errorPassword">Password minimal 6 karakter</div>
+
+    <label for="konfirmasi">Konfirmasi Password</label>
+    <input type="password" id="konfirmasi" placeholder="Ulangi password">
+    <div class="error" id="errorKonfirmasi">Password tidak cocok</div>
+
+    <button type="submit">Daftar</button>
+    <div class="success-msg" id="successMsg">Registrasi berhasil!</div>
+  </form>
+</div>
+
+<script>
+document.getElementById('registerForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  let valid = true;
+
+  const nama = document.getElementById('nama');
+  const email = document.getElementById('email');
+  const password = document.getElementById('password');
+  const konfirmasi = document.getElementById('konfirmasi');
+
+  const errorNama = document.getElementById('errorNama');
+  const errorEmail = document.getElementById('errorEmail');
+  const errorPassword = document.getElementById('errorPassword');
+  const errorKonfirmasi = document.getElementById('errorKonfirmasi');
+  const successMsg = document.getElementById('successMsg');
+
+  // reset error
+  [errorNama, errorEmail, errorPassword, errorKonfirmasi].forEach(el => el.style.display = 'none');
+  successMsg.style.display = 'none';
+
+  // validasi nama
+  if (nama.value.trim() === '') {
+    errorNama.style.display = 'block';
+    valid = false;
+  }
+
+  // validasi email sederhana
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email.value.trim())) {
+    errorEmail.style.display = 'block';
+    valid = false;
+  }
+
+  // validasi password
+  if (password.value.length < 6) {
+    errorPassword.style.display = 'block';
+    valid = false;
+  }
+
+  // validasi konfirmasi password
+  if (konfirmasi.value !== password.value || konfirmasi.value === '') {
+    errorKonfirmasi.style.display = 'block';
+    valid = false;
+  }
+
+  if (valid) {
+    successMsg.style.display = 'block';
+    // di sini bisa ditambahkan kode untuk mengirim data ke server (fetch/AJAX)
+    console.log('Data registrasi:', {
+      nama: nama.value,
+      email: email.value,
+      password: password.value
+    });
+    this.reset();
+  }
+});
+</script>
+
+</body>
+</html>
